@@ -1,0 +1,48 @@
+:root {
+  /* Strict Brand Color Palette */
+  --color-ivory: #F8F4EC;
+  --color-gold: #D4AF37;
+  --color-gold-hover: #C19B26;
+  --color-bronze: #8C6B3F;
+  --color-brown: #3B3028;
+  --color-brown-muted: #6E5D50;
+  --color-white: #FFFFFF;
+  --color-border: rgba(59, 48, 40, 0.12);
+  --color-border-strong: rgba(59, 48, 40, 0.22);
+
+  /* Typography System */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Responsive Type Scale */
+  --text-h1: clamp(2rem, 3vw, 2.5rem);
+  --text-h2: clamp(1.625rem, 2.2vw, 2rem);
+  --text-h3: clamp(1.25rem, 1.6vw, 1.5rem);
+  --text-h4: clamp(1rem, 1.2vw, 1.1875rem);
+  --text-h5: 1rem;
+  --text-body: clamp(0.875rem, 0.95vw, 0.9375rem);
+  --text-secondary: 0.875rem;
+  --text-nav: 0.875rem;
+  --text-btn: 0.875rem;
+  --text-label: 0.8125rem;
+  --text-badge: 0.75rem;
+  --text-caption: 0.75rem;
+
+  /* Font Weights */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Line Heights */
+  --lh-h1: 1.15;
+  --lh-h2: 1.2;
+  --lh-h3: 1.3;
+  --lh-h4: 1.35;
+  --lh-h5: 1.4;
+  --lh-body: 1.65;
+  --lh-secondary: 1.6;
+  --lh-ui: 1.4;
+
+  /* Motion */
+  --ease-luxury: cubic-bezier(0.16, 1, 0.3, 1);
+}

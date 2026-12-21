@@ -1,0 +1,6 @@
+{
+  "name": "Suvarna Atelier — Fine Gold, Diamonds & Bridal Jewellery",
+  "description": "Luxury Indian fine jewellery e-commerce storefront featuring 22K BIS hallmarked gold, IGI certified diamonds, bridal heritage sets, and boutique locator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
